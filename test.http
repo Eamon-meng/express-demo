@@ -1,0 +1,21 @@
+POST http://localhost:3000/demos HTTP/1.1
+Authorization:  name: header value
+Content-Type: application/json
+
+{
+     "name":"周瑜",
+     "title":"周瑜打黄盖一个愿打一个愿挨"
+}
+###
+PUT http://localhost:3000/demos/4 HTTP/1.1
+Authorization:  name: header value
+Content-Type: application/json
+
+{
+     "name":"赵云",
+     "title":"常胜将军"
+}
+###
+Delete http://localhost:3000/demos/15 HTTP/1.1
+Authorization:  name: header value
+Content-Type: application/json
